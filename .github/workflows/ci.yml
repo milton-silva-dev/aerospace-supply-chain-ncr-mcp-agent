@@ -1,20 +1,23 @@
-name: Aerospace NCR CI
+﻿name: Aerospace Quality & MCP CI/CD
 
 on:
   push:
+    branches: [ main ]
   pull_request:
+    branches: [ main ]
 
 jobs:
-  audit-and-test:
+  validate-aerospace-ncr:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - name: Install test dependencies
-        run: python -m pip install --upgrade pip pytest
-      - name: Run deterministic audit
-        run: python aerospace_ncr_engine.py
-      - name: Run pytest
-        run: pytest -v
+          python-version: '3.11'
+      - name: Install pytest
+        run: pip install pytest
+      - name: Run Aerospace NCR Engine & Pytest Suite
+        run: |
+          python aerospace_ncr_engine.py
+          pytest -v
