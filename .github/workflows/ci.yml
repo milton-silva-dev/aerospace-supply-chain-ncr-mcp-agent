@@ -1,0 +1,20 @@
+name: Aerospace NCR CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  audit-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test dependencies
+        run: python -m pip install --upgrade pip pytest
+      - name: Run deterministic audit
+        run: python aerospace_ncr_engine.py
+      - name: Run pytest
+        run: pytest -v

@@ -1,0 +1,307 @@
+{
+  "generated_at": "2026-12-22",
+  "rule_set": "AS9100-Deterministic-v1",
+  "lots": [
+    {
+      "lot_id": "LOT-2601-FS",
+      "component": "Painel de fuselagem",
+      "supplier": "AeroAluminio Brasil",
+      "part_number": "FSH-2210-A",
+      "nominal_mm": 12.5,
+      "measured_mm": 12.506,
+      "tolerance_mm": 0.01,
+      "coc_status": "valid",
+      "coc_expiry": "2027-03-31",
+      "as9100_status": "certified",
+      "ncr_count_12m": 1,
+      "criticality": "high",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.006,
+      "checks": {
+        "dimensional": true,
+        "coc": true,
+        "as9100": true,
+        "recurrence": true
+      },
+      "failed_checks": [],
+      "risk_score": 0,
+      "status": "aprovado",
+      "disposition": "LIBERAR_LOTE",
+      "quarantine_required": false,
+      "supplier_block_required": false,
+      "human_signoff_required": false,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": false
+      }
+    },
+    {
+      "lot_id": "LOT-2602-HA",
+      "component": "Atuador hidraulico",
+      "supplier": "HydroActuate SA",
+      "part_number": "ACT-440-B",
+      "nominal_mm": 35.0,
+      "measured_mm": 35.018,
+      "tolerance_mm": 0.015,
+      "coc_status": "valid",
+      "coc_expiry": "2027-08-15",
+      "as9100_status": "certified",
+      "ncr_count_12m": 4,
+      "criticality": "critical",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.018,
+      "checks": {
+        "dimensional": false,
+        "coc": true,
+        "as9100": true,
+        "recurrence": false
+      },
+      "failed_checks": [
+        "dimensional",
+        "recurrence"
+      ],
+      "risk_score": 45,
+      "status": "reprovado",
+      "disposition": "BLOQUEAR_FORNECEDOR",
+      "quarantine_required": true,
+      "supplier_block_required": true,
+      "human_signoff_required": true,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": true
+      }
+    },
+    {
+      "lot_id": "LOT-2603-AV",
+      "component": "Modulo aviônico",
+      "supplier": "Avionics Prime",
+      "part_number": "AVX-7900-C",
+      "nominal_mm": 80.0,
+      "measured_mm": 80.0,
+      "tolerance_mm": 0.05,
+      "coc_status": "expired",
+      "coc_expiry": "2026-10-31",
+      "as9100_status": "certified",
+      "ncr_count_12m": 2,
+      "criticality": "critical",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.0,
+      "checks": {
+        "dimensional": true,
+        "coc": false,
+        "as9100": true,
+        "recurrence": true
+      },
+      "failed_checks": [
+        "coc"
+      ],
+      "risk_score": 30,
+      "status": "reprovado",
+      "disposition": "BLOQUEAR_FORNECEDOR",
+      "quarantine_required": true,
+      "supplier_block_required": true,
+      "human_signoff_required": true,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": true
+      }
+    },
+    {
+      "lot_id": "LOT-2604-TI",
+      "component": "Fixador de titanio",
+      "supplier": "TitanFast Aerospace",
+      "part_number": "TFX-M8-4",
+      "nominal_mm": 8.0,
+      "measured_mm": 8.003,
+      "tolerance_mm": 0.005,
+      "coc_status": "valid",
+      "coc_expiry": "2028-01-20",
+      "as9100_status": "certified",
+      "ncr_count_12m": 0,
+      "criticality": "high",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.003,
+      "checks": {
+        "dimensional": true,
+        "coc": true,
+        "as9100": true,
+        "recurrence": true
+      },
+      "failed_checks": [],
+      "risk_score": 0,
+      "status": "aprovado",
+      "disposition": "LIBERAR_LOTE",
+      "quarantine_required": false,
+      "supplier_block_required": false,
+      "human_signoff_required": false,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": false
+      }
+    },
+    {
+      "lot_id": "LOT-2605-FS",
+      "component": "Longarina estrutural",
+      "supplier": "AeroAluminio Brasil",
+      "part_number": "LON-6100-D",
+      "nominal_mm": 45.25,
+      "measured_mm": 45.27,
+      "tolerance_mm": 0.01,
+      "coc_status": "valid",
+      "coc_expiry": "2027-03-31",
+      "as9100_status": "certified",
+      "ncr_count_12m": 3,
+      "criticality": "high",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.02,
+      "checks": {
+        "dimensional": false,
+        "coc": true,
+        "as9100": true,
+        "recurrence": false
+      },
+      "failed_checks": [
+        "dimensional",
+        "recurrence"
+      ],
+      "risk_score": 45,
+      "status": "reprovado",
+      "disposition": "BLOQUEAR_FORNECEDOR",
+      "quarantine_required": true,
+      "supplier_block_required": true,
+      "human_signoff_required": true,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": true
+      }
+    },
+    {
+      "lot_id": "LOT-2606-HA",
+      "component": "Valvula servo-hidraulica",
+      "supplier": "HydroActuate SA",
+      "part_number": "HSV-205-A",
+      "nominal_mm": 22.5,
+      "measured_mm": 22.507,
+      "tolerance_mm": 0.01,
+      "coc_status": "valid",
+      "coc_expiry": "2027-08-15",
+      "as9100_status": "certified",
+      "ncr_count_12m": 4,
+      "criticality": "critical",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.007,
+      "checks": {
+        "dimensional": true,
+        "coc": true,
+        "as9100": true,
+        "recurrence": false
+      },
+      "failed_checks": [
+        "recurrence"
+      ],
+      "risk_score": 20,
+      "status": "reprovado",
+      "disposition": "BLOQUEAR_FORNECEDOR",
+      "quarantine_required": false,
+      "supplier_block_required": true,
+      "human_signoff_required": true,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": true
+      }
+    },
+    {
+      "lot_id": "LOT-2607-AV",
+      "component": "Unidade de processamento aviônico",
+      "supplier": "Avionics Prime",
+      "part_number": "CPU-5100-X",
+      "nominal_mm": 105.0,
+      "measured_mm": 105.004,
+      "tolerance_mm": 0.02,
+      "coc_status": "missing",
+      "coc_expiry": "2026-12-31",
+      "as9100_status": "certified",
+      "ncr_count_12m": 2,
+      "criticality": "critical",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.004,
+      "checks": {
+        "dimensional": true,
+        "coc": false,
+        "as9100": true,
+        "recurrence": true
+      },
+      "failed_checks": [
+        "coc"
+      ],
+      "risk_score": 30,
+      "status": "reprovado",
+      "disposition": "BLOQUEAR_FORNECEDOR",
+      "quarantine_required": true,
+      "supplier_block_required": true,
+      "human_signoff_required": true,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": true
+      }
+    },
+    {
+      "lot_id": "LOT-2608-TI",
+      "component": "Perno de titanio",
+      "supplier": "TitanFast Aerospace",
+      "part_number": "PIN-TI-12",
+      "nominal_mm": 12.0,
+      "measured_mm": 12.012,
+      "tolerance_mm": 0.02,
+      "coc_status": "valid",
+      "coc_expiry": "2028-01-20",
+      "as9100_status": "suspended",
+      "ncr_count_12m": 1,
+      "criticality": "high",
+      "audit_date": "2026-12-22",
+      "deviation_mm": 0.012,
+      "checks": {
+        "dimensional": true,
+        "coc": true,
+        "as9100": false,
+        "recurrence": true
+      },
+      "failed_checks": [
+        "as9100"
+      ],
+      "risk_score": 25,
+      "status": "reprovado",
+      "disposition": "BLOQUEAR_FORNECEDOR",
+      "quarantine_required": true,
+      "supplier_block_required": true,
+      "human_signoff_required": true,
+      "traceability": {
+        "rule_set": "AS9100-Deterministic-v1",
+        "audit_method": "calculo_python_sql",
+        "human_signoff_required": true
+      }
+    }
+  ],
+  "summary": {
+    "lot_count": 8,
+    "approved": 2,
+    "rejected": 6,
+    "quarantine_count": 5,
+    "blocked_suppliers": [
+      "AeroAluminio Brasil",
+      "Avionics Prime",
+      "HydroActuate SA",
+      "TitanFast Aerospace"
+    ],
+    "blocked_supplier_count": 4,
+    "average_risk_score": 24.38,
+    "human_signoff_required": true
+  }
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Painel de Qualidade Aeroespacial</title>
+<style>
+body { margin:0; background:#0b1120; color:#e5e7eb; font-family:Segoe UI,Arial,sans-serif; }
+header { padding:24px 32px; border-bottom:1px solid #26324a; background:#111827; } h1 { margin:0; font-size:24px; } header p { color:#94a3b8; }
+.summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; padding:24px 32px 8px; }
+.kpi { background:#151f31; border:1px solid #26324a; border-radius:10px; padding:16px; } .kpi b { display:block; font-size:28px; color:#38bdf8; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; padding:24px 32px 40px; }
+.card { background:#151f31; border:1px solid #26324a; border-radius:12px; padding:18px; } .card.fail { border-left:4px solid #ef4444; } .card.pass { border-left:4px solid #22c55e; }
+.card-head { display:flex; justify-content:space-between; font-size:12px; color:#94a3b8; } .card-head strong { color:#22c55e; } .card.fail .card-head strong { color:#ef4444; }
+.card h2 { font-size:17px; margin:12px 0 4px; } .card p { color:#94a3b8; } .metrics { display:flex; gap:20px; border-top:1px solid #26324a; border-bottom:1px solid #26324a; padding:10px 0; }
+.metrics small { display:block; color:#94a3b8; } .disposition { color:#fbbf24 !important; font-weight:700; }
+</style></head><body>
+<header><h1>Painel de Qualidade Aeroespacial</h1><p>Auditoria determinística AS9100 / CoC · 2026-12-22</p></header>
+<section class="summary">
+<div class="kpi"><small>Lotes auditados</small><b>8</b></div>
+<div class="kpi"><small>Aprovados</small><b>2</b></div>
+<div class="kpi"><small>Reprovados</small><b>6</b></div>
+<div class="kpi"><small>Quarentenas</small><b>5</b></div>
+<div class="kpi"><small>Risco médio</small><b>24.38</b></div>
+</section><section class="grid">
+        <article class="card pass">
+          <div class="card-head"><span>LOT-2601-FS</span><strong>APROVADO</strong></div>
+          <h2>Painel de fuselagem</h2>
+          <p>AeroAluminio Brasil · HIGH</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>0</b></div>
+            <div><small>Desvio</small><b>0.006 mm</b></div>
+            <div><small>NCR 12m</small><b>1</b></div>
+          </div>
+          <p class="disposition">LIBERAR_LOTE</p>
+          <small>Falhas: Nenhum</small>
+        </article>
+        <article class="card fail">
+          <div class="card-head"><span>LOT-2602-HA</span><strong>REPROVADO</strong></div>
+          <h2>Atuador hidraulico</h2>
+          <p>HydroActuate SA · CRITICAL</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>45</b></div>
+            <div><small>Desvio</small><b>0.018 mm</b></div>
+            <div><small>NCR 12m</small><b>4</b></div>
+          </div>
+          <p class="disposition">BLOQUEAR_FORNECEDOR</p>
+          <small>Falhas: dimensional, recurrence</small>
+        </article>
+        <article class="card fail">
+          <div class="card-head"><span>LOT-2603-AV</span><strong>REPROVADO</strong></div>
+          <h2>Modulo aviônico</h2>
+          <p>Avionics Prime · CRITICAL</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>30</b></div>
+            <div><small>Desvio</small><b>0.0 mm</b></div>
+            <div><small>NCR 12m</small><b>2</b></div>
+          </div>
+          <p class="disposition">BLOQUEAR_FORNECEDOR</p>
+          <small>Falhas: coc</small>
+        </article>
+        <article class="card pass">
+          <div class="card-head"><span>LOT-2604-TI</span><strong>APROVADO</strong></div>
+          <h2>Fixador de titanio</h2>
+          <p>TitanFast Aerospace · HIGH</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>0</b></div>
+            <div><small>Desvio</small><b>0.003 mm</b></div>
+            <div><small>NCR 12m</small><b>0</b></div>
+          </div>
+          <p class="disposition">LIBERAR_LOTE</p>
+          <small>Falhas: Nenhum</small>
+        </article>
+        <article class="card fail">
+          <div class="card-head"><span>LOT-2605-FS</span><strong>REPROVADO</strong></div>
+          <h2>Longarina estrutural</h2>
+          <p>AeroAluminio Brasil · HIGH</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>45</b></div>
+            <div><small>Desvio</small><b>0.02 mm</b></div>
+            <div><small>NCR 12m</small><b>3</b></div>
+          </div>
+          <p class="disposition">BLOQUEAR_FORNECEDOR</p>
+          <small>Falhas: dimensional, recurrence</small>
+        </article>
+        <article class="card fail">
+          <div class="card-head"><span>LOT-2606-HA</span><strong>REPROVADO</strong></div>
+          <h2>Valvula servo-hidraulica</h2>
+          <p>HydroActuate SA · CRITICAL</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>20</b></div>
+            <div><small>Desvio</small><b>0.007 mm</b></div>
+            <div><small>NCR 12m</small><b>4</b></div>
+          </div>
+          <p class="disposition">BLOQUEAR_FORNECEDOR</p>
+          <small>Falhas: recurrence</small>
+        </article>
+        <article class="card fail">
+          <div class="card-head"><span>LOT-2607-AV</span><strong>REPROVADO</strong></div>
+          <h2>Unidade de processamento aviônico</h2>
+          <p>Avionics Prime · CRITICAL</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>30</b></div>
+            <div><small>Desvio</small><b>0.004 mm</b></div>
+            <div><small>NCR 12m</small><b>2</b></div>
+          </div>
+          <p class="disposition">BLOQUEAR_FORNECEDOR</p>
+          <small>Falhas: coc</small>
+        </article>
+        <article class="card fail">
+          <div class="card-head"><span>LOT-2608-TI</span><strong>REPROVADO</strong></div>
+          <h2>Perno de titanio</h2>
+          <p>TitanFast Aerospace · HIGH</p>
+          <div class="metrics">
+            <div><small>Risco</small><b>25</b></div>
+            <div><small>Desvio</small><b>0.012 mm</b></div>
+            <div><small>NCR 12m</small><b>1</b></div>
+          </div>
+          <p class="disposition">BLOQUEAR_FORNECEDOR</p>
+          <small>Falhas: as9100</small>
+        </article></section></body></html>
